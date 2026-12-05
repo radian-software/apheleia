@@ -229,6 +229,7 @@
     ;; Note: do not pass any parser or printer flags to shfmt,
     ;; doing so causes editorconfig configuration to be bypassed altogether.
     (shfmt . ("shfmt" "-filename" filepath "-"))
+    (shuck . ("shuck" "format" "--stdin-filename" filepath "-"))
     (rufo . ("rufo" "--filename" filepath "--simple-exit"))
     (stylua . ("stylua" "-"))
     (rustfmt . ("rustfmt" "--quiet" "--emit" "stdout"))
