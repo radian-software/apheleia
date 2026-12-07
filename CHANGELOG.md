@@ -24,8 +24,13 @@ The format is based on [Keep a Changelog].
 
 ### New Formatters
 
+* [shuck](https://ewhauser.github.io/shuck/) has been added as shell code formatter.
+  It is not enabled by default; `shfmt` remains the default for `bash-ts-mode`
+  ([#419]).
 * [tombi](https://tombi-toml.github.io/tombi) has been added as a TOML formatter.
   It is not enabled by default; `taplo` remains the default for TOML modes.
+
+[#419]: https://github.com/radian-software/apheleia/pull/419
 
 ## 4.6.0 (released 2026-09-02)
 ### Changes
