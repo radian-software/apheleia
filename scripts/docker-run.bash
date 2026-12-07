@@ -6,7 +6,8 @@ repo="$(git rev-parse --show-toplevel)"
 
 if [[ -z "${USE_PODMAN:-}" ]]; then
     docker=(docker)
-    if [[ "$OSTYPE" != darwin* ]] && [[ "$EUID" != 0 ]] && [[ -z "${CI:-}" ]]; then
+    if [[ "$OSTYPE" != darwin* ]] \
+           && [[ "$EUID" != 0 ]] && [[ -z "${CI:-}" ]]; then
         docker=(sudo -E "${docker[@]}")
     fi
 else
