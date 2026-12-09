@@ -3,7 +3,7 @@
 All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog].
 
-## Unreleased
+## 4.7.0 (released 2026-12-09)
 ### Changed formatters
 
 * Robotidy is replaced with Robocop because upstream says the former
@@ -18,7 +18,7 @@ The format is based on [Keep a Changelog].
 ### Compatibility
 
 * Fixed byte-compilation warnings in Emacs 31 (usage of `if-let` and
-  `when-let`). See [#413].
+  `when-let`). See [#414].
 
 [#414]: https://github.com/radian-software/apheleia/pull/414
 
