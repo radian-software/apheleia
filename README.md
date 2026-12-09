@@ -43,6 +43,14 @@ The approach is as follows:
    quadratic time, which is why it is only applied if necessary and to
    a single patch region.
 
+**Security:** Apheleia runs the formatters that you have installed. If
+you have a project with dependencies (e.g. NPM with Prettier), then
+where possible it runs the formatter and configuration specified by
+the project, as opposed to what's globally available. This of course
+means that if you are working inside a malicious codebase, then
+Apheleia could run malicious code. Keep this in mind if you turn on
+the mode globally.
+
 ## Installation
 
 Apheleia is available on [MELPA](https://melpa.org/). It is easiest
